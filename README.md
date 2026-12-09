@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kombo is a unified API for HR and ATS integrations, enabling B2B SaaS companies to connect with HRIS, payroll, recruiting, and learning systems through a single integration.
+Kombo provides a unified API platform that connects B2B SaaS companies with a wide range of HR, payroll, recruiting, and learning systems. By offering a single integration point, it simplifies data flow across hundreds of HRIS, ATS, and LMS solutions, enabling faster onboarding, consistent data management, and scalable people‑data infrastructure for enterprises.
 
 **Areas:** Applicant Tracking · Embedded iPaaS · HRIS · LMS · Payroll · Unified API · Recruiting · Integration
 
@@ -72,9 +72,8 @@ Kombo is a unified API for HR and ATS integrations, enabling B2B SaaS companies 
 
 Everything profiled for Kombo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kombo/](https://apis.io/providers/kombo/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (8)
 
-- [Kombo AI Apply API](https://apis.io/apis/kombo/kombo-ai-apply-api/) — Endpoints for AI-powered job application features.
 - [Kombo Custom Endpoints API](https://apis.io/apis/kombo/kombo-custom-endpoints-api/) — Custom integration-specific endpoints.
 - [Kombo General API](https://apis.io/apis/kombo/kombo-general-api/) — The General API from Kombo — 12 operation(s) for general.
 - [Kombo Connect API](https://apis.io/apis/kombo/kombo-kombo-connect-api/) — Endpoints for Kombo Connect, our end-user-facing flow for setting up new integrations.
@@ -82,11 +81,17 @@ Everything profiled for Kombo is published on APIs.io rather than in this reposi
 - [Kombo Unified ATS (Assessment & Background Check) API](https://apis.io/apis/kombo/kombo-unified-ats-assessment-background-check-api-api/) — Unified endpoints to operate Assessments and Background Checks for many applicant tracking systems.
 - [Kombo Unified HRIS API](https://apis.io/apis/kombo/kombo-unified-hris-api-api/) — Unified endpoints to access all the HR concepts you might need.
 - [Kombo Unified LMS API](https://apis.io/apis/kombo/kombo-unified-lms-api-api/) — Unified endpoints to access all the LMS concepts you might need.
-- [Kombo API](https://apis.io/apis/kombo/kombo-kombo-api-api/) — The Kombo API API from Kombo — 0 operation(s) for kombo api.
+- [Kombo AI Apply API](https://apis.io/apis/kombo/kombo-ai-apply-api/) — Endpoints for AI-powered job application features.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Kombo Webhooks](https://apis.io/asyncapis/kombo/kombo-webhooks/)
 
 #### Agentic access (1)
 
@@ -94,7 +99,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Kombo Agentic Access](https://apis.io/agentic-access/kombo/kombo-agentic-access/)
 
-#### JSON Schema (535)
+#### JSON Schema (577)
 
 The data models the API reads and writes.
 
@@ -123,13 +128,19 @@ The data models the API reads and writes.
 - [DeleteIntegrationsIntegrationIdParameterIntegrationId](https://apis.io/schemas/kombo/kombo-deleteintegrationsintegrationidparameterintegrationid/)
 - [DeleteIntegrationsIntegrationIdPositiveResponse](https://apis.io/schemas/kombo/kombo-deleteintegrationsintegrationidpositiveresponse/)
 - [DeleteIntegrationsIntegrationIdRequestBody](https://apis.io/schemas/kombo/kombo-deleteintegrationsintegrationidrequestbody/)
-- …and 510 more published on APIs.io
+- …and 552 more published on APIs.io
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
 - [Kombo Structure](https://apis.io/json-structure/kombo/kombo-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Kombo Context](https://apis.io/jsonld/kombo/kombo-context/)
 
 #### Vocabulary (1)
 
@@ -182,19 +193,21 @@ Postman and Open Collection request collections.
 - [Kombo AI Apply Unified HRIS API API](https://apis.io/collections/kombo/open-kombo-unified-hris-api-api/)
 - [Kombo AI Apply Unified LMS API API](https://apis.io/collections/kombo/open-kombo-unified-lms-api-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Kombo — jsonschema rules](https://apis.io/rules/kombo/kombo-jsonschema-spectral-rules/)
+- [Kombo API Rules](https://apis.io/rules/kombo/kombo-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Kombo Authentication](https://apis.io/security/kombo/kombo-authentication/)
 - [Kombo Domain Security](https://apis.io/security/kombo/kombo-domain-security/)
 - [Kombo Trust Center](https://apis.io/security/kombo/kombo-trust-center/)
+- [Kombo Vulnerability Disclosure](https://apis.io/security/kombo/kombo-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -218,24 +231,25 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.kombo.dev)
+- [Website](https://www.kombo.devwww.kombo.dev)
 - [Documentation](https://docs.kombo.dev)
+- [Getting started](https://docs.kombo.dev/help-center/onboarding)
 - [Blog](https://www.kombo.dev/blog)
 - [Security](https://security.kombo.dev)
-- [GitHub](https://github.com/kombo-api)
+- [Compliance](https://security.kombo.dev/)
 
 ## API Evangelist rating
 
-**Kin Score 40.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 42.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 51.6 |
+| Contract quality | 60.2 |
 | Contract governance | 9.8 |
-| Operational transparency | 18.4 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 47.6 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
 **Agent readiness 27.7** — agent-aware
 
@@ -250,7 +264,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -262,6 +276,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Employment & Payroll
 
