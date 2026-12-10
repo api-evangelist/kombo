@@ -231,7 +231,7 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.kombo.devwww.kombo.dev)
+- [Website](https://www.kombo.dev)
 - [Documentation](https://docs.kombo.dev)
 - [Getting started](https://docs.kombo.dev/help-center/onboarding)
 - [Blog](https://www.kombo.dev/blog)
